@@ -27,10 +27,9 @@ Please do not "fix" these casually — they are the demo:
 
 | Where | What is wrong |
 | --- | --- |
-| `.summary-card__totals` | A `max-height` clips the block, slicing the **Total** row in half. Subtotal, shipping and tax read fine, so it looks like a rendering glitch rather than a missing element. |
 | `.summary-card__note` | `#b3b8c2` on white is roughly 2.2:1 — below the WCAG AA minimum of 4.5:1 for body text. |
 
-Both are the kind of thing a designer catches in a screenshot and a developer cannot
+This is the kind of thing a designer catches in a screenshot and a developer cannot
 reproduce from a description, which is exactly the handover Pinpoint is about.
 
 ## Layout
