@@ -141,16 +141,10 @@
   font-weight: 600;
 }
 
-/*
- * Totals sit in their own block above the pay button. The height keeps the card
- * from growing past the fold on a laptop screen.
- */
 .summary-card__totals {
   margin: 0;
   padding-top: 16px;
   border-top: 1px solid var(--line);
-  max-height: 130px;
-  overflow: hidden;
 }
 
 .summary-total {
