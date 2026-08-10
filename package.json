@@ -1,0 +1,16 @@
+{
+  "name": "pinpoint-demo-shop",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "A deliberately imperfect shop, used to demonstrate the Pinpoint review loop.",
+  "scripts": {
+    "dev": "vite --port 5180 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 5180 --strictPort"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3",
+    "vite": "^5.4.10"
+  }
+}

@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Northwind — Checkout</title>
+    <link rel="stylesheet" href="/src/styles/base.css" />
+    <link rel="stylesheet" href="/src/styles/checkout.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-header__brand" href="/">Northwind</a>
+      <nav class="site-header__nav" aria-label="Main">
+        <a href="/">Shop</a>
+        <a href="/">Orders</a>
+        <a class="site-header__cart" href="/">Cart <span class="site-header__count">3</span></a>
+      </nav>
+    </header>
+
+    <main class="checkout" id="checkout">
+      <h1 class="checkout__title">Checkout</h1>
+      <div class="checkout__grid">
+        <section class="checkout__main" aria-labelledby="details-heading">
+          <h2 id="details-heading" class="section-title">Delivery details</h2>
+          <form class="delivery-form" novalidate>
+            <div class="field">
+              <label class="field__label" for="full-name">Full name</label>
+              <input class="field__input" id="full-name" name="full-name" value="Dana Tester" />
+            </div>
+            <div class="field">
+              <label class="field__label" for="address">Address</label>
+              <input class="field__input" id="address" name="address" value="21 Wenlock Road" />
+            </div>
+            <div class="field field--split">
+              <div>
+                <label class="field__label" for="city">City</label>
+                <input class="field__input" id="city" name="city" value="London" />
+              </div>
+              <div>
+                <label class="field__label" for="postcode">Postcode</label>
+                <input class="field__input" id="postcode" name="postcode" value="N1 7GU" />
+              </div>
+            </div>
+            <fieldset class="shipping">
+              <legend class="section-title">Shipping method</legend>
+              <label class="shipping__option">
+                <input type="radio" name="shipping" value="standard" checked />
+                <span class="shipping__name">Standard</span>
+                <span class="shipping__eta">3–5 working days</span>
+                <span class="shipping__price">$12.00</span>
+              </label>
+              <label class="shipping__option">
+                <input type="radio" name="shipping" value="express" />
+                <span class="shipping__name">Express</span>
+                <span class="shipping__eta">Next working day</span>
+                <span class="shipping__price">$28.00</span>
+              </label>
+            </fieldset>
+          </form>
+        </section>
+
+        <aside class="checkout__aside" aria-labelledby="summary-heading">
+          <div class="summary-card">
+            <h2 id="summary-heading" class="section-title">Order summary</h2>
+            <ul class="summary-card__lines" id="summary-lines"></ul>
+            <dl class="summary-card__totals" id="summary-totals"></dl>
+            <button class="summary-card__pay" type="button">Pay now</button>
+            <p class="summary-card__note">You can review your order before it is charged.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

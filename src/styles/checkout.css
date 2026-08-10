@@ -1,0 +1,212 @@
+.checkout {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 36px 40px 72px;
+}
+
+.checkout__title {
+  margin: 0 0 24px;
+  font-size: 28px;
+  letter-spacing: -0.02em;
+}
+
+.checkout__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 380px;
+  gap: 32px;
+  align-items: start;
+}
+
+.checkout__main,
+.summary-card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+}
+
+/* --- delivery form --------------------------------------------------- */
+
+.delivery-form {
+  display: grid;
+  gap: 16px;
+}
+
+.field {
+  display: grid;
+  gap: 6px;
+}
+
+.field--split {
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.field__label {
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.field__input {
+  height: 40px;
+  padding: 0 12px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--surface);
+}
+
+.field__input:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+}
+
+.shipping {
+  margin: 8px 0 0;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.shipping__option {
+  display: grid;
+  grid-template-columns: auto 1fr auto auto;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 0;
+}
+
+.shipping__option + .shipping__option {
+  border-top: 1px solid var(--line);
+}
+
+.shipping__eta {
+  color: var(--ink-soft);
+  font-size: 13px;
+}
+
+.shipping__price {
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+/* --- order summary --------------------------------------------------- */
+
+.summary-card {
+  position: sticky;
+  top: 24px;
+}
+
+.summary-card__lines {
+  margin: 0 0 16px;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 14px;
+}
+
+.cart-row {
+  display: grid;
+  grid-template-columns: 40px 1fr auto;
+  align-items: center;
+  gap: 12px;
+}
+
+.cart-row__thumb {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background: #eef1f6;
+  color: var(--ink-soft);
+  font-weight: 600;
+}
+
+.cart-row__name {
+  margin: 0;
+  font-weight: 500;
+}
+
+.cart-row__variant {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+.cart-row__price {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+}
+
+/*
+ * Totals sit in their own block above the pay button. The height keeps the card
+ * from growing past the fold on a laptop screen.
+ */
+.summary-card__totals {
+  margin: 0;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+  max-height: 130px;
+  overflow: hidden;
+}
+
+.summary-total {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 5px 0;
+}
+
+.summary-total__label {
+  color: var(--ink-soft);
+}
+
+.summary-total__value {
+  margin: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.summary-total--grand .summary-total__label,
+.summary-total--grand .summary-total__value {
+  color: var(--ink);
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.summary-card__pay {
+  width: 100%;
+  height: 44px;
+  margin-top: 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--accent);
+  color: var(--accent-ink);
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.summary-card__pay:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.summary-card__note {
+  margin: 10px 0 0;
+  font-size: 12px;
+  color: #b3b8c2;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .checkout__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .summary-card {
+    position: static;
+  }
+}
